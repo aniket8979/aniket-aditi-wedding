@@ -130,6 +130,7 @@ body{background:#3d0a18}
 .band:not(.ivory) .gold{background:linear-gradient(100deg,#e8c57d 20%,#fffbe0 40%,#e8c57d 60%,#fff0bd 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text}
 .lite .gold,.lite .mandala,.lite .march{animation:none}
 #cover{cursor:pointer}
+main{overflow:hidden} /* sliding sections page ki lambai na badlein */
 </style>
 </head>
 <body class="locked">
@@ -348,7 +349,7 @@ function autoScroll(){
   function step(t){
     if (stopped) return;
     y += SPEED * Math.min(t - last, 100) / 1000; last = t;
-    window.scrollTo({top: y, behavior:'instant'});
+    window.scrollTo({top: Math.min(y, max()), behavior:'instant'});
     if (y < max()) requestAnimationFrame(step);
     else setTimeout(() => { if (!stopped) window.scrollTo({top: 0, behavior:'smooth'}); }, 1500);
   }
