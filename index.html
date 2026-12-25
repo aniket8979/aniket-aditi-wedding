@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#22040c">
+<title>Aniket &amp; Aditi - Wedding Invitation</title>
+<meta property="og:url" content="https://aniket8979.github.io/aniket-aditi-wedding/">
+<meta property="og:image" content="https://aniket8979.github.io/aniket-aditi-wedding/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aniket &amp; Aditi - Wedding Invitation">
+<meta property="og:description" content="Wedding Invitation · M S Farms, Hathras Road. Tap to open.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#22040c;--bg2:#3d0a18;--gold:#d9b36c;--gold2:#f7e3ac;--cream:#fbf1dc}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:'Jost',system-ui,sans-serif;font-weight:300;font-size:18px;line-height:1.65;text-align:center;overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+.script{font-family:'Marcellus',Georgia,serif;font-weight:400;letter-spacing:.02em}
+.gold{background:linear-gradient(100deg,#a9813f 20%,#fff3c4 40%,#c99d52 60%,#f7e3ac 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.caps{text-transform:uppercase;letter-spacing:.3em;font-size:13px;color:var(--gold)}
+
+/* envelope cover */
+#cover{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:safe center;overflow:hidden auto;gap:clamp(10px,2.4vh,24px);padding:12px 0;background:radial-gradient(circle at 50% 40%,#4a0d1e,#160207 75%);transition:opacity 1s .5s,visibility 1s .5s}
+#cover.open{opacity:0;visibility:hidden}
+.gods{display:flex;gap:10px;justify-content:center;width:min(92vw,380px);flex:none}
+.gods figure{flex:1;min-width:0;font:14px 'Marcellus',Georgia,serif;color:var(--gold2);letter-spacing:.08em}
+.gods svg{display:block;width:100%;max-height:23vh}
+#baraat{display:block;width:min(100vw,440px);flex:none}
+.march{animation:march .9s ease-in-out infinite}
+@keyframes march{50%{transform:translateY(-3px)}}
+.flap b{display:block;padding-top:10px;font:400 min(23px,3.3vh) 'Marcellus',Georgia,serif;color:#6a0f22;letter-spacing:.03em}
+.flap span{display:block;font-size:min(13px,1.8vh);line-height:1.2;color:#6a0f22;letter-spacing:.2em;text-transform:uppercase}
+.env:after{content:"";position:absolute;inset:6px;border:1px solid #8a6a2e88;border-radius:5px;pointer-events:none}
+.env{flex:none;position:relative;width:min(84vw,340px,44vh);aspect-ratio:3/2;background:linear-gradient(160deg,#f6e7c8,#dcc391);border-radius:8px;box-shadow:0 25px 60px #000a;perspective:800px}
+.env:before{content:"";position:absolute;inset:0;background:linear-gradient(20deg,#e9d5a8,#f3e2bd);clip-path:polygon(0 100%,50% 45%,100% 100%)}
+.flap{position:absolute;inset:0 0 38% 0;background:linear-gradient(#ead4a3,#d5b778);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
+.open .flap{transform:rotateX(180deg)}
+#seal{position:absolute;left:50%;top:62%;transform:translate(-50%,-50%);width:clamp(72px,13vh,104px);height:clamp(72px,13vh,104px);display:flex;align-items:center;justify-content:center;padding:0;border-radius:50%;border:2px solid #e8c57d;background:radial-gradient(circle at 35% 30%,#a11d38,#560a19);color:var(--gold2);font:26px 'Marcellus',Georgia,serif;box-shadow:0 8px 18px #0007;cursor:pointer;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.09)}}
+
+section{position:relative;padding:72px 24px;max-width:520px;margin:auto}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.frame{position:absolute;inset:16px;border:1px solid #d9b36c88;border-radius:200px 200px 12px 12px;pointer-events:none}
+.frame:after{content:"";position:absolute;inset:8px;border:1px solid #d9b36c44;border-radius:inherit}
+.name{font-size:clamp(56px,18vw,88px);line-height:1.2;padding:0 .15em}
+.amp{font-size:34px;color:var(--gold)}
+.hint{background:none;border:0;font-family:inherit;padding:10px;position:relative;z-index:1;cursor:pointer;margin-top:24px;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+h2{font-size:36px;line-height:1.3;margin-bottom:14px}
+.card{border:1px solid #d9b36c66;border-radius:18px;background:linear-gradient(160deg,#4a0d1ecc,#2a0610cc);padding:28px 20px;box-shadow:0 15px 40px #0006}
+
+.scratch{position:relative;width:100%;max-width:320px;height:170px;margin:auto;border-radius:16px;overflow:hidden;border:2px solid var(--gold)}
+.scratch div{height:100%;display:flex;flex-direction:column;justify-content:center;background:var(--cream);color:#560a19}
+.scratch b{font:400 28px 'Marcellus',Georgia,serif}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transition:opacity .7s}
+
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.count div{border:1px solid #d9b36c66;border-radius:12px;padding:14px 2px}
+.count b{display:block;font-size:30px;color:var(--gold2);font-variant-numeric:tabular-nums}
+.count span{font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+
+.ev{margin-top:14px}
+.ev h3{font:400 24px 'Marcellus',Georgia,serif;color:var(--gold2)}
+.ev b{display:block;font-size:26px;font-weight:500}
+.sub{font-family:'Marcellus',Georgia,serif;font-size:21px;color:var(--gold2)}
+.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.22em;margin-right:8px;flex:none}
+.ic.big{display:block;width:46px;height:46px;margin:0 auto 8px;color:var(--gold);stroke-width:1.3}
+.ic.solo{margin:0}
+#seal .ic{width:80%;height:80%;margin:0;stroke-width:2.4}
+.ic.namaste{display:block;width:104px;height:104px;margin:0 auto 22px;color:var(--gold2);stroke-width:1.5}
+.btn{display:block;width:100%;margin-top:12px;padding:15px;border-radius:50px;border:1px solid var(--gold);background:transparent;color:var(--gold2);font:500 17px 'Jost',system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.fill{background:linear-gradient(100deg,#b8904a,#f7e3ac,#c99d52);color:#3d0a18;border:0}
+textarea,input{width:100%;margin-top:12px;padding:13px;border-radius:12px;border:1px solid #d9b36c66;background:#1a0309;color:var(--cream);font:300 17px 'Jost',system-ui,sans-serif}
+#music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:#3d0a18dd;color:var(--gold2);font-size:20px}
+.reveal{opacity:0;transform:translateY(34px);transition:1s}
+.reveal.in{opacity:1;transform:none}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-diya" viewBox="0 0 24 24"><path d="M3 13h18c-1 4.5-4.5 7-9 7s-8-2.500-9-7z"/><path d="M12 3c2.500 3 3 4.500 3 6a3 3 0 0 1-6 0c0-1.500.5-3 3-6z"/></symbol><symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 1.500-4.500 3-6 0 2 1 3 2 3 1.500-2 1.500-5 1-8z"/><path d="M5 22h14"/></symbol><symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.500a2.500 2.500 0 0 1 0 5H17M8 2v4M12 2v4"/></symbol><symbol id="i-dinner" viewBox="0 0 24 24"><path d="M5 3v6a2 2 0 0 0 4 0V3M7 3v18M18 21V3c-2.500 1.500-4 4.500-4 9h4"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M3 21l1.600-4.800A9 9 0 1 1 8 19.500z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l.5-1.800-2.200-1-1 1c-1.200-.5-2.500-1.800-3-3l1-1-1-2.200z"/></symbol><symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.500"/><path d="M12 9.500C8 7 9.500 2 12 2s4 5 0 7.500zM14.500 12c2.500-4 7.500-2.500 7.500 0s-5 4-7.500 0zM12 14.500c4 2.500 2.500 7.500 0 7.500s-4-5 0-7.500zM9.500 12C7 16 2 14.500 2 12s5-4 7.500 0z"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol><symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.600 10.500l6.800-4M8.600 13.500l6.800 4"/></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol><symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol><symbol id="i-namaste" viewBox="0 0 64 64"><path d="M31 9c-2.500 0-4 2-4.500 5l-3 17-6.500 9c-1 1.500-1 3 .5 4.500l7.500 7.500c3.500-2.500 6-6 6-11V11.500c0-1.500 0-2.500 0-2.500z"/><path d="M26.500 25v12c0 3-1.500 5-4 7M17 44l-8 7 9 10 8-8"/><g transform="matrix(-1 0 0 1 64 0)"><path d="M31 9c-2.500 0-4 2-4.500 5l-3 17-6.500 9c-1 1.500-1 3 .5 4.500l7.500 7.500c3.500-2.500 6-6 6-11V11.500c0-1.500 0-2.500 0-2.500z"/><path d="M26.500 25v12c0 3-1.500 5-4 7M17 44l-8 7 9 10 8-8"/></g></symbol><symbol id="i-ganesh" viewBox="0 0 100 100"><path d="M35 33C22 21 7 29 9 46c2 15 16 21 28 9M29 37c-9-2-13 7-10 13 2 5 7 7 11 5"/><g transform="matrix(-1 0 0 1 100 0)"><path d="M35 33C22 21 7 29 9 46c2 15 16 21 28 9M29 37c-9-2-13 7-10 13 2 5 7 7 11 5"/></g><path d="M37 28l1-12 7 6 5-13 5 13 7-6 1 12M35 31q15-7 30 0M35 31c-3 7-2 16 3 22M65 31c3 7 2 16-3 22"/><path d="M38 45q4-4 8 0M54 45q4-4 8 0M46 33q0 8 4 8t4-8M50 33v5"/><path d="M45 50c1 9 2 14-1 21-4 10 2 20 13 19 10-1 13-12 6-15-5-2-9 3-5 6M55 50c0 8 2 15-1 21-2 5 0 10 5 10"/><path d="M43 60c-3 5-9 6-13 2M57 60c3 5 9 6 13 2"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21C5 15.500 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 7.500-10 13z"/></symbol></svg>
+<canvas id="fx"></canvas>
+
+<div id="cover">
+  <div class="gods"><figure><svg viewBox="0 0 200 200" role="img" aria-label="Ram Sita"><path d="M6 196V80C6 30 60 30 100 4c40 26 94 26 94 76v116z" fill="#4a0d1e" stroke="#d9b36c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 196V82c0-40 50-42 86-66 36 24 86 26 86 66v114" fill="none" stroke="#d9b36c" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(66 50)"><circle cx="0" cy="22" r="23" fill="none" stroke="#d9b36c" stroke-width="1.5"/><path d="M-27 8q-24 66 0 134" fill="none" stroke="#d9b36c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-27 8v134" fill="none" stroke="#f7e3ac" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-17 46q17-8 34 0l-3 34h-28z" fill="#8fb8de"/><path d="M-15 78h30l7 64h-16l-6-40-6 40h-16z" fill="#f2b830" stroke="#d9b36c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M-15 46l26 34h-9l-21-28z" fill="#e8862e"/><path d="M-15 77h30v7h-30z" fill="#d9b36c"/><path d="M-17 48q-9 14-7 32M17 48q9 14 6 24" fill="none" stroke="#8fb8de" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-14 143h11M3 143h11" fill="none" stroke="#d9b36c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 33h8v10h-8z" fill="#8fb8de"/><circle cx="0" cy="24" r="13" fill="#8fb8de"/><path d="M-8 24q3 -3 6 0M2 24q3 -3 6 0" fill="none" stroke="#2a0610" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 30q4 3.500 8 0" fill="none" stroke="#c8203f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-13" cy="28" r="2" fill="#f7e3ac"/><circle cx="13" cy="28" r="2" fill="#f7e3ac"/><path d="M-13 24q-2-17 13-17t13 17q-4-9-13-10-9 1-13 10z" fill="#1b0a10"/><path d="M-12 14l-2-12 8 6 6-13 6 13 8-6-2 12q-12-5-24 0z" fill="#d9b36c" stroke="#f7e3ac" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="5" r="2.2" fill="#c8203f"/><path d="M-2 14l2 6 2-6" fill="none" stroke="#c8203f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-8 42q8 12 16 0" fill="none" stroke="#f7e3ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="49" r="2.5" fill="#f7e3ac"/></g><g transform="translate(134 50)"><circle cx="0" cy="22" r="23" fill="none" stroke="#d9b36c" stroke-width="1.5"/><path d="M-19 10q19-22 38 0l8 62q-8 6-13-2l-3-34h-22l-3 34q-5 8-13 2z" fill="#e4607a" stroke="#d9b36c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M-14 45q14-6 28 0l-3 30h-22z" fill="#c8203f"/><path d="M-11 74h22l15 69h-52z" fill="#c8203f" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-23 136h46M-4 80l-8 60M4 80l8 60" fill="none" stroke="#f7e3ac" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 47l-26 28 6 4 24-22z" fill="#e4607a"/><path d="M-14 50q-8 16 6 22M14 50q8 16-6 22" fill="none" stroke="#f0c09a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 68l5 4M12 68l-5 4" fill="none" stroke="#f7e3ac" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 33h8v10h-8z" fill="#f0c09a"/><circle cx="0" cy="24" r="13" fill="#f0c09a"/><path d="M-8 24q3 -3 6 0M2 24q3 -3 6 0" fill="none" stroke="#2a0610" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 30q4 3.500 8 0" fill="none" stroke="#c8203f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-13" cy="28" r="2" fill="#f7e3ac"/><circle cx="13" cy="28" r="2" fill="#f7e3ac"/><path d="M-13 24q-2-17 13-17t13 17q-4-9-13-10-9 1-13 10z" fill="#1b0a10"/><path d="M-12 14l-2-12 8 6 6-13 6 13 8-6-2 12q-12-5-24 0z" fill="#d9b36c" stroke="#f7e3ac" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="5" r="2.2" fill="#c8203f"/><circle cx="0" cy="17" r="1.6" fill="#c8203f"/><path d="M-8 42q8 12 16 0" fill="none" stroke="#f7e3ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="49" r="2.5" fill="#f7e3ac"/></g><path d="M82 108q18 34 36 0" fill="none" stroke="#f08a24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="84" cy="112" r="3" fill="#fbf1dc"/><circle cx="90" cy="121" r="3" fill="#e4607a"/><circle cx="100" cy="125" r="3" fill="#fbf1dc"/><circle cx="110" cy="121" r="3" fill="#e4607a"/><circle cx="116" cy="112" r="3" fill="#fbf1dc"/><path d="M14 194h172" fill="none" stroke="#d9b36c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Ram Sita</figcaption></figure><figure><svg viewBox="0 0 200 200" role="img" aria-label="Shiv Parvati"><path d="M6 196V80C6 30 60 30 100 4c40 26 94 26 94 76v116z" fill="#4a0d1e" stroke="#d9b36c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 196V82c0-40 50-42 86-66 36 24 86 26 86 66v114" fill="none" stroke="#d9b36c" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(66 50)"><circle cx="0" cy="22" r="23" fill="none" stroke="#d9b36c" stroke-width="1.5"/><path d="M28 6v137" fill="none" stroke="#f7e3ac" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 8q0 18 9 18t9-18M28 0v26" fill="none" stroke="#f7e3ac" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-17 46q17-8 34 0l-3 34h-28z" fill="#8fb8de"/><path d="M-15 78h30l7 64h-16l-6-40-6 40h-16z" fill="#e8862e" stroke="#d9b36c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M-15 46l26 34h-9l-21-28z" fill="#8a5a2b"/><path d="M-15 77h30v7h-30z" fill="#d9b36c"/><path d="M-17 48q-9 14-7 32M17 48q9 14 6 24" fill="none" stroke="#8fb8de" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-14 143h11M3 143h11" fill="none" stroke="#d9b36c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 92l7 4M6 108l8 3M-13 118l7 3M4 90l8 2" fill="none" stroke="#2a0610" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 33h8v10h-8z" fill="#8fb8de"/><circle cx="0" cy="24" r="13" fill="#8fb8de"/><path d="M-8 24q3 -3 6 0M2 24q3 -3 6 0" fill="none" stroke="#2a0610" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 30q4 3.500 8 0" fill="none" stroke="#c8203f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-13" cy="28" r="2" fill="#f7e3ac"/><circle cx="13" cy="28" r="2" fill="#f7e3ac"/><path d="M-13 24q-2-17 13-17t13 17q-4-9-13-10-9 1-13 10z" fill="#1b0a10"/><path d="M-7 9q-4-13 7-13t7 13z" fill="#1b0a10"/><path d="M9 -1q10 3 7 14 6-13-7-14z" fill="#fbf1dc"/><path d="M0 14v7" fill="none" stroke="#c8203f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 40q9 16 19 2t4-12" fill="none" stroke="#2f8f6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="29" r="2.5" fill="#2f8f6b"/></g><g transform="translate(134 50)"><circle cx="0" cy="22" r="23" fill="none" stroke="#d9b36c" stroke-width="1.5"/><path d="M-19 10q19-22 38 0l8 62q-8 6-13-2l-3-34h-22l-3 34q-5 8-13 2z" fill="#c8203f" stroke="#d9b36c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M-14 45q14-6 28 0l-3 30h-22z" fill="#2f8f6b"/><path d="M-11 74h22l15 69h-52z" fill="#2f8f6b" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-23 136h46M-4 80l-8 60M4 80l8 60" fill="none" stroke="#f7e3ac" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 47l-26 28 6 4 24-22z" fill="#c8203f"/><path d="M-14 50q-8 16 6 22M14 50q8 16-6 22" fill="none" stroke="#f0c09a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 68l5 4M12 68l-5 4" fill="none" stroke="#f7e3ac" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 33h8v10h-8z" fill="#f0c09a"/><circle cx="0" cy="24" r="13" fill="#f0c09a"/><path d="M-8 24q3 -3 6 0M2 24q3 -3 6 0" fill="none" stroke="#2a0610" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 30q4 3.500 8 0" fill="none" stroke="#c8203f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-13" cy="28" r="2" fill="#f7e3ac"/><circle cx="13" cy="28" r="2" fill="#f7e3ac"/><path d="M-13 24q-2-17 13-17t13 17q-4-9-13-10-9 1-13 10z" fill="#1b0a10"/><path d="M-12 14l-2-12 8 6 6-13 6 13 8-6-2 12q-12-5-24 0z" fill="#d9b36c" stroke="#f7e3ac" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="5" r="2.2" fill="#c8203f"/><circle cx="0" cy="17" r="1.6" fill="#c8203f"/><path d="M-8 42q8 12 16 0" fill="none" stroke="#f7e3ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="49" r="2.5" fill="#f7e3ac"/></g><path d="M82 108q18 34 36 0" fill="none" stroke="#f08a24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="84" cy="112" r="3" fill="#fbf1dc"/><circle cx="90" cy="121" r="3" fill="#e4607a"/><circle cx="100" cy="125" r="3" fill="#fbf1dc"/><circle cx="110" cy="121" r="3" fill="#e4607a"/><circle cx="116" cy="112" r="3" fill="#fbf1dc"/><path d="M14 194h172" fill="none" stroke="#d9b36c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Shiv Parvati</figcaption></figure></div>
+  <div class="env"><div class="flap"><b>Upadhyay Family</b><span>invites you</span></div><button id="seal" aria-label="Open invitation"><svg class="ic" aria-hidden="true"><use href="#i-ganesh"/></svg></button></div>
+  <p>Touch Ganesh Ji to open</p>
+  <svg id="baraat" viewBox="0 -28 460 146" role="img" aria-label="Baraat and doli procession"><g class="march"><g transform="translate(26 0)"><path d="M-4 82l-6 22M4 82l7 22" fill="none" stroke="#fbf1dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 56h18l4 30h-26z" fill="#2f8f6b" stroke="#d9b36c" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="47" r="8" fill="#f0c09a"/><path d="M-9 44q1-12 9-12t9 12q-9-4-18 0z" fill="#c8203f"/><path d="M-9 62l12 6M9 60l8 6" fill="none" stroke="#f0c09a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="14" cy="72" rx="13" ry="10" fill="#8a4a20" stroke="#f7e3ac" stroke-width="1.500"/><path d="M6 65l14 14M20 65l-14 14" fill="none" stroke="#f7e3ac" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(70 0)"><path d="M-4 82l-6 22M4 82l7 22" fill="none" stroke="#fbf1dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 56h18l4 30h-26z" fill="#e8862e" stroke="#d9b36c" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="47" r="8" fill="#f0c09a"/><path d="M-9 44q1-12 9-12t9 12q-9-4-18 0z" fill="#f2b830"/><path d="M2 50l22 10" fill="none" stroke="#f7e3ac" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 55l8 4-6 7z" fill="#d9b36c"/><path d="M-6 60l16-4" fill="none" stroke="#f0c09a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(150 0)"><path d="M-30 66q-16 4-14 26M-24 78l-6 26M-14 80l4 24M20 80l-4 24M28 76l10 18-4 10" fill="none" stroke="#fbf1dc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-32 66q4-12 26-8h24q4-18 16-30l6-10 3 10q14 8 18 22l-10 6-12-8q-2 24-16 34-30 10-52-2-6-6-3-14z" fill="#fbf1dc"/><path d="M32 28q-12 10-16 30" fill="none" stroke="#d9b36c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="45" cy="32" r="1.8" fill="#2a0610"/><path d="M38 16l-2-12 8 9z" fill="#c8203f"/><path d="M-18 60h32l-4 24h-24z" fill="#c8203f" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 46L8 52" fill="none" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 36q10-8 20 0l4 28h-28z" fill="#f4dca0" stroke="#d9b36c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 62l10 18" fill="none" stroke="#fbf1dc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-8 40l14 24" fill="none" stroke="#c8203f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 42l8 10" fill="none" stroke="#f0c09a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-2" cy="27" r="8" fill="#f0c09a"/><path d="M-12 24q1-14 11-14t11 13q-11-4-22 1z" fill="#c8203f" stroke="#d9b36c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 10l3-8 2 9" fill="#d9b36c"/><path d="M5 24v12" fill="none" stroke="#f7e3ac" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-6 10V-2" fill="none" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-32 0q26-26 52 0z" fill="#c8203f" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-30 0v6M-18 0v6M-6 0v6M6 0v6M18 0v6" fill="none" stroke="#f7e3ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-16 2l8 34" fill="none" stroke="#d9b36c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(348 0)"><path d="M-62 66h124" fill="none" stroke="#d9b36c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-28 38q28-36 56 0z" fill="#c8203f" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 10V2" fill="none" stroke="#d9b36c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="2" r="3" fill="#f7e3ac"/><path d="M-32 38h64v5h-64z" fill="#d9b36c"/><path d="M-27 43h54v40h-54z" fill="#7a1029" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="58" r="8" fill="#f0c09a"/><path d="M-13 80q0-34 13-34t13 34z" fill="#c8203f" stroke="#d9b36c" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="60" r="6.5" fill="#f0c09a"/><path d="M-4 59q1.500-1.500 3 0M1 59q1.500-1.500 3 0" fill="none" stroke="#2a0610" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M-27 43q18 10 2 40h-2zM27 43q-18 10-2 40h2z" fill="#e4607a" stroke="#d9b36c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31 83h62v6h-62z" fill="#d9b36c"/><path d="M-24 43v7M-12 43v9M0 43v7M12 43v9M24 43v7" fill="none" stroke="#f2b830" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(-56 0)"><path d="M-4 82l-6 22M4 82l7 22" fill="none" stroke="#fbf1dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 56h18l4 30h-26z" fill="#f2b830" stroke="#d9b36c" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="47" r="8" fill="#f0c09a"/><path d="M-9 44q1-12 9-12t9 12q-9-4-18 0z" fill="#c8203f"/><path d="M0 62l8 4" fill="none" stroke="#f0c09a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(56 0)"><path d="M-4 82l-6 22M4 82l7 22" fill="none" stroke="#fbf1dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 56h18l4 30h-26z" fill="#f2b830" stroke="#d9b36c" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="47" r="8" fill="#f0c09a"/><path d="M-9 44q1-12 9-12t9 12q-9-4-18 0z" fill="#c8203f"/><path d="M0 62l-8 4" fill="none" stroke="#f0c09a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g></g></g><path d="M0 108h460" fill="none" stroke="#d9b36c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="26" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="44" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="62" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="80" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="98" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="116" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="134" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="152" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="170" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="188" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="206" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="224" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="242" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="260" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="278" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="296" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="314" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="332" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="350" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="368" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="386" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="404" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="422" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="440" cy="113" r="1.5" fill="#f7e3ac"/><circle cx="458" cy="113" r="1.5" fill="#f7e3ac"/></svg>
+</div>
+
+<button id="music" hidden aria-label="Music on or off"><svg class="ic solo" aria-hidden="true"><use href="#i-music"/></svg></button>
+
+<main>
+  <section class="hero">
+    <div class="frame"></div>
+    <svg class="ic big" aria-hidden="true"><use href="#i-diya"/></svg>
+    <p id="blessing"></p>
+    <p class="caps" id="eyebrow"></p>
+    <h1 class="script name gold">Aniket</h1>
+    <div class="script amp">&amp;</div>
+    <h1 class="script name gold">Aditi</h1>
+    <p class="caps" id="heroDate"></p>
+    <p>M S Farms, Hathras Road</p>
+    <button class="hint caps" id="more">See more below<br><svg class="ic solo" aria-hidden="true"><use href="#i-down"/></svg></button>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script gold">Welcome</h2>
+    <p class="sub">Dear Family and Friends,</p>
+    <p style="margin-top:10px">With folded hands and happy hearts, we invite you and your whole family to the wedding of Aniket and Aditi. Please come, bless the couple and share our joy.</p>
+    <p class="sub" style="margin:14px 0 14px">R. P. Sharma and Family</p>
+    <svg class="ic namaste" role="img" aria-label="Folded hands, namaste"><use href="#i-namaste"/></svg>
+    <div class="card ev"><svg class="ic big" aria-hidden="true"><use href="#i-diya"/></svg><h3>Blessings of Elders</h3><p>We start every new step with the love and blessings of our elders.</p></div>
+    <div class="card ev"><svg class="ic big" aria-hidden="true"><use href="#i-home"/></svg><h3>One Big Family</h3><p>This wedding joins two families. You are a part of our family too.</p></div>
+    <div class="card ev"><svg class="ic big" aria-hidden="true"><use href="#i-heart"/></svg><h3>Our Guest is Our Joy</h3><p>Your coming will make our happy day complete.</p></div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script gold">Wedding Date</h2>
+    <p style="margin-bottom:18px">Rub the gold box with your finger</p>
+    <div class="scratch">
+      <div><span id="weekday"></span><b id="fullDate"></b><span><svg class="ic solo" aria-hidden="true"><use href="#i-heart"/></svg></span></div>
+      <canvas id="sc"></canvas>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script gold" id="countTitle"></h2>
+    <div class="count" id="count"></div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script gold">Timings</h2>
+    <p class="sub">What happens and when</p>
+    <div class="card ev"><svg class="ic big" aria-hidden="true"><use href="#i-fire"/></svg><h3>Wedding Ceremony</h3><p>Sindoor and Phere</p><b>Morning 10:00 AM</b></div>
+    <div class="card ev"><svg class="ic big" aria-hidden="true"><use href="#i-cup"/></svg><h3>Evening Snacks</h3><b>From 4:00 PM</b></div>
+    <div class="card ev"><svg class="ic big" aria-hidden="true"><use href="#i-dinner"/></svg><h3>Dinner</h3><b>From 5:30 PM</b></div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script gold">Wedding Place</h2>
+    <div class="card">
+      <svg class="ic big" aria-hidden="true"><use href="#i-pin"/></svg>
+      <p class="sub" style="font-size:26px">M S Farms</p>
+      <p>Hathras Road, Poiya,<br>Uttar Pradesh 283126</p>
+      <a class="btn fill" href="https://maps.app.goo.gl/pMxQYZanohzW5aA1A" target="_blank" rel="noopener"><svg class="ic " aria-hidden="true"><use href="#i-pin"/></svg>Show the Way on Map</a>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script gold">Blessings</h2>
+    <div class="card">
+      <p>Your blessings are the best gift for us.</p>
+      <input id="who" placeholder="Your name" autocomplete="name">
+      <textarea id="wish" rows="3" placeholder="Write your wishes here"></textarea>
+      <button class="btn fill" id="send"><svg class="ic " aria-hidden="true"><use href="#i-chat"/></svg>Send on WhatsApp</button>
+      <button class="btn" id="shower"><svg class="ic " aria-hidden="true"><use href="#i-flower"/></svg>Drop Flowers</button>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="script gold">Call Us</h2>
+    <p class="sub">Ask us anything</p>
+    <div class="card ev"><h3>R. P. Sharma</h3><p>Father of Aniket</p><p>+91 94124 25338</p>
+      <a class="btn" href="tel:+919412425338"><svg class="ic " aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+      <a class="btn" href="https://wa.me/919412425338" target="_blank" rel="noopener"><svg class="ic " aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a></div>
+    <div class="card ev"><h3>Aniket (Groom)</h3><p>+91 89792 31204</p>
+      <a class="btn" href="tel:+918979231204"><svg class="ic " aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+      <a class="btn" href="https://wa.me/918979231204" target="_blank" rel="noopener"><svg class="ic " aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a></div>
+  </section>
+
+  <section class="reveal">
+    <a class="btn" id="cal" target="_blank" rel="noopener"><svg class="ic " aria-hidden="true"><use href="#i-calendar"/></svg>Save the Date</a>
+    <button class="btn" id="share"><svg class="ic " aria-hidden="true"><use href="#i-share"/></svg>Share with Family</button>
+    <p class="script gold" style="font-size:30px;margin-top:44px">With love,<br>Aniket &amp; Aditi</p>
+  </section>
+</main>
+
+<script>
+// ====== YAHAN SE BADLIYE ======
+const CFG = {
+  date: '2027-03-10',   // YYYY-MM-DD
+  whatsapp: '918979231204', // wishes is number pe aayenge
+  blessing: 'Shri Ganeshaya Namah'
+};
+// ==============================
+
+const $ = id => document.getElementById(id);
+const [Y,M,D] = CFG.date.split('-').map(Number);
+const day = new Date(Y, M-1, D), dayEnd = new Date(Y, M-1, D+1);
+const married = Date.now() >= dayEnd;
+const fmt = o => day.toLocaleDateString('en-GB', o);
+const fullDate = fmt({day:'numeric', month:'long', year:'numeric'});
+$('fullDate').textContent = fullDate;
+$('weekday').textContent = fmt({weekday:'long'});
+$('heroDate').textContent = fullDate.split(' ').join(' · ');
+
+$('blessing').textContent = CFG.blessing;
+$('eyebrow').textContent = married ? 'Celebrating our wedding' : 'Wedding Invitation';
+
+function tick(){
+  const now = Date.now();
+  const today = now >= day && now < dayEnd;
+  const after = now >= dayEnd;
+  $('countTitle').textContent = today ? 'Wedding is Today!' : after ? 'Time Together' : 'Time Left';
+  // shaadi se pehle countdown fere (10 AM) tak
+  let s = Math.floor(Math.abs((after ? day : new Date(Y, M-1, D, 10)) - now) / 1000);
+  const parts = [[86400,'Days'],[3600,'Hours'],[60,'Minutes'],[1,'Seconds']];
+  $('count').hidden = today;
+  $('count').innerHTML = parts.map(([n,l]) => { const v = Math.floor(s/n); s %= n; return `<div><b>${v}</b><span>${l}</span></div>`; }).join('');
+}
+tick(); setInterval(tick, 1000);
+
+// calendar: shaadi ke baad yearly anniversary
+const ymd = d => d.getFullYear() + String(d.getMonth()+1).padStart(2,'0') + String(d.getDate()).padStart(2,'0');
+$('cal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' +
+  encodeURIComponent(married ? 'Aniket & Aditi Anniversary' : 'Aniket & Aditi Wedding') +
+  `&dates=${ymd(day)}/${ymd(dayEnd)}` + (married ? '&recur=RRULE:FREQ%3DYEARLY' : '') +
+  '&location=' + encodeURIComponent('M S Farms, Hathras Road, Poiya, Uttar Pradesh 283126') +
+  '&details=' + encodeURIComponent('Wedding Ceremony 10:00 AM · Snacks 4:00 PM · Dinner 5:30 PM\nhttps://maps.app.goo.gl/pMxQYZanohzW5aA1A');
+
+// petals + gold dust
+const fx = $('fx'), g = fx.getContext('2d');
+let parts = [], W, H;
+function size(){ const r = devicePixelRatio || 1; W = innerWidth; H = innerHeight; fx.width = W*r; fx.height = H*r; g.setTransform(r,0,0,r,0,0); }
+size(); addEventListener('resize', size);
+const rnd = (a,b) => a + Math.random()*(b-a);
+function add(n, petal, burst){
+  for (let i=0;i<n;i++) parts.push({x:rnd(0,W), y:burst ? rnd(-H*.6,0) : rnd(0,H), r:petal ? rnd(5,10) : rnd(.6,2),
+    vy:petal ? rnd(1,2.8) : rnd(.15,.5), a:rnd(0,7), petal, once:burst, end:burst ? performance.now() + 5000 : Infinity,
+    c:petal ? ['#e4506a','#f08aa0','#f2a03d','#c92c4a'][i%4] : '#f7e3ac'});
+}
+add(45, false);
+function draw(){
+  g.clearRect(0,0,W,H);
+  const now = performance.now();
+  parts = parts.filter(p => !(p.once && (p.y > H+20 || now > p.end)));
+  for (const p of parts){
+    p.y += p.vy; p.a += .03; p.x += Math.sin(p.a)*.7;
+    if (p.y > H+20) p.y = -10;
+    // phool aakhri 1.5 sec mein dheere se gayab
+    g.fillStyle = p.c; g.globalAlpha = p.petal ? .9 * Math.min(1, (p.end - now)/1500) : Math.max(0, .4 + .4*Math.sin(p.a*2));
+    g.beginPath(); g.ellipse(p.x, p.y, p.r, p.petal ? p.r*.6 : p.r, p.a, 0, 7); g.fill();
+  }
+  requestAnimationFrame(draw);
+}
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw();
+const shower = () => add(90, true, true);
+
+// original music-box melody, WebAudio se (koi file nahi)
+let ac, out, timer, step = 0, playing = false;
+const tune = [0,4,7,12,9,7,4,7, 2,5,9,14,12,9,5,9, -1,2,7,11,9,7,2,7, 0,4,7,12,16,12,7,4];
+function note(){
+  const t = ac.currentTime, o = ac.createOscillator(), v = ac.createGain();
+  o.type = 'triangle';
+  o.frequency.value = 392 * Math.pow(2, tune[step++ % tune.length]/12);
+  v.gain.setValueAtTime(.12, t); v.gain.exponentialRampToValueAtTime(.001, t+1.4);
+  o.connect(v).connect(out); o.start(t); o.stop(t+1.5);
+}
+function music(on){
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return;
+  if (!ac) { ac = new AC(); out = ac.createGain(); out.connect(ac.destination); }
+  playing = on; clearInterval(timer);
+  if (on) { ac.resume(); note(); timer = setInterval(note, 420); }
+  $('music').innerHTML = `<svg class="ic solo"><use href="#i-${on ? 'music' : 'mute'}"/></svg>`;
+}
+$('music').onclick = () => music(!playing);
+document.addEventListener('visibilitychange', () => { if (document.hidden && playing) music(false); });
+
+$('seal').onclick = () => {
+  $('cover').classList.add('open');
+  document.body.classList.remove('locked');
+  $('music').hidden = false;
+  music(true); shower();
+  navigator.vibrate?.(60);
+};
+
+// scratch card
+const sc = $('sc'), c = sc.getContext('2d');
+let ready = false, down = false, moves = 0;
+function paint(){
+  if (ready) return;
+  sc.width = sc.offsetWidth; sc.height = sc.offsetHeight;
+  const gr = c.createLinearGradient(0,0,sc.width,sc.height);
+  gr.addColorStop(0,'#a9813f'); gr.addColorStop(.5,'#f7e3ac'); gr.addColorStop(1,'#a9813f');
+  c.fillStyle = gr; c.fillRect(0,0,sc.width,sc.height);
+  c.fillStyle = '#560a19'; c.font = '22px Marcellus, Georgia'; c.textAlign = 'center';
+  c.fillText('Rub Here', sc.width/2, sc.height/2+7);
+}
+paint();
+function scratch(e){
+  if (!down) return;
+  ready = true;
+  const r = sc.getBoundingClientRect();
+  c.globalCompositeOperation = 'destination-out';
+  c.beginPath(); c.arc(e.clientX-r.left, e.clientY-r.top, 24, 0, 7); c.fill();
+  if (++moves === 35) { sc.style.opacity = 0; sc.style.pointerEvents = 'none'; shower(); }
+}
+sc.onpointerdown = e => { down = true; sc.setPointerCapture(e.pointerId); scratch(e); };
+sc.onpointermove = scratch;
+sc.onpointerup = sc.onpointercancel = () => down = false;
+
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), {threshold:.15});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+$('shower').onclick = shower;
+$('more').onclick = () => $('more').closest('section').nextElementSibling.scrollIntoView({behavior:'smooth'});
+$('send').onclick = () => {
+  const who = $('who').value.trim(), wish = $('wish').value.trim() || 'Lots of love and blessings to both of you!';
+  const text = `Aniket & Aditi,\n${wish}${who ? '\n— ' + who : ''}`;
+  open(`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(text)}`, '_blank');
+};
+$('share').onclick = () => {
+  const text = `Aniket & Aditi Wedding - ${fullDate}`;
+  if (navigator.share) navigator.share({title:text, text, url:location.href}).catch(() => {});
+  else open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + location.href), '_blank');
+};
+</script>
+</body>
+</html>
