@@ -343,6 +343,10 @@ $('cover').onclick = () => {
   document.body.classList.remove('locked');
   $('music').hidden = false;
   music(true); shower();
+  // 2 sec baad page thoda neeche sarke, taaki pata chale aur bhi hai (agar guest ne khud scroll nahi kiya)
+  let touched = false;
+  ['touchstart','wheel','keydown'].forEach(ev => setTimeout(() => addEventListener(ev, () => touched = true, {once:true, passive:true}), 100));
+  setTimeout(() => { if (!touched && scrollY < 20) window.scrollBy({top: Math.round(innerHeight * .32), behavior:'smooth'}); }, 2000);
   if (navigator.vibrate) navigator.vibrate(60);
 };
 
