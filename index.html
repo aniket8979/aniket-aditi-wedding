@@ -315,8 +315,8 @@ function draw(){
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw();
 const shower = () => add(lite ? 35 : 90, true, true);
 
-// Ganpati Vandana (CC0 recording, Wikimedia Commons)
-const song = new Audio('aarti.mp3');
+// background music
+const song = new Audio('music.mp3');
 song.loop = true; song.preload = 'auto';
 let playing = false;
 function icon(){ $('music').innerHTML = `<svg class="ic solo"><use href="#i-${playing ? 'music' : 'mute'}"/></svg>`; }
