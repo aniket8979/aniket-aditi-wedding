@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#22040c">
 <title>Aniket &amp; Aditi - Wedding Invitation</title>
 <meta property="og:url" content="https://aniket8979.github.io/aniket-aditi-wedding/">
-<meta property="og:image" content="https://aniket8979.github.io/aniket-aditi-wedding/preview.jpg?v=6">
+<meta property="og:image" content="https://aniket8979.github.io/aniket-aditi-wedding/preview.jpg?v=7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aniket &amp; Aditi - Wedding Invitation">
-<meta property="og:description" content="Upadhyay Family invites you · M S Farms, Hathras Road. Tap to open.">
+<meta property="og:description" content="Upadhyay Family invites you · M S Farms, Hathras Road, Agra. Tap to open.">
 <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@500;600&family=EB+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#22040c;--bg2:#3d0a18;--gold:#d9b36c;--gold2:#f7e3ac;--cream:#fbf1dc}
@@ -159,7 +159,7 @@ body{background:#3d0a18}
     <div class="script amp">&amp;</div>
     <h1 class="script name gold">Aditi</h1>
     <p class="caps" id="heroDate"></p>
-    <p>M S Farms, Hathras Road</p>
+    <p>M S Farms, Hathras Road, Agra</p>
     <button class="hint caps" id="more">Come, see more<br><svg class="ic solo" aria-hidden="true"><use href="#i-down"/></svg></button>
   </section>
 
@@ -207,8 +207,14 @@ body{background:#3d0a18}
     <div class="card">
       <svg class="ic big" aria-hidden="true"><use href="#i-pin"/></svg>
       <p class="sub" style="font-size:26px">M S Farms</p>
-      <p>Hathras Road, Poiya,<br>Uttar Pradesh 283126</p>
+      <p>Hathras Road, Poiya,<br>Agra, Uttar Pradesh 283126</p>
       <a class="btn fill" href="https://maps.app.goo.gl/pMxQYZanohzW5aA1A" target="_blank" rel="noopener"><svg class="ic " aria-hidden="true"><use href="#i-pin"/></svg>Show Me the Way</a>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <svg class="ic big" aria-hidden="true"><use href="#i-home"/></svg>
+      <p class="sub" style="font-size:24px">Our Home</p>
+      <p>Patthar Wali Gali, Sati Nagar Road,<br>Chandan Nagar, Naraich, Rambagh,<br>Agra 282006</p>
+      <a class="btn fill" href="https://maps.app.goo.gl/w4UuZhGXzLKpFTZA8" target="_blank" rel="noopener"><svg class="ic " aria-hidden="true"><use href="#i-pin"/></svg>Show Me the Way Home</a>
     </div>
   </section>
 
@@ -285,7 +291,7 @@ const ymd = d => d.getFullYear() + String(d.getMonth()+1).padStart(2,'0') + Stri
 $('cal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' +
   encodeURIComponent(married ? 'Aniket & Aditi Anniversary' : 'Aniket & Aditi Wedding') +
   `&dates=${ymd(day)}/${ymd(dayEnd)}` + (married ? '&recur=RRULE:FREQ%3DYEARLY' : '') +
-  '&location=' + encodeURIComponent('M S Farms, Hathras Road, Poiya, Uttar Pradesh 283126') +
+  '&location=' + encodeURIComponent('M S Farms, Hathras Road, Poiya, Agra, Uttar Pradesh 283126') +
   '&details=' + encodeURIComponent('Wedding Ceremony 10:00 AM · Snacks 4:00 PM · Dinner 5:30 PM\nhttps://maps.app.goo.gl/pMxQYZanohzW5aA1A');
 
 // petals + gold dust
