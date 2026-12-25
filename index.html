@@ -337,16 +337,31 @@ function music(on){
 $('music').onclick = () => music(!playing);
 document.addEventListener('visibilitychange', () => { if (document.hidden && playing) music(false); });
 
+// 2 sec baad page apne aap neeche chalta hai, end pe thoda upar. Guest chhue to turant ruk jata hai.
+const SPEED = 80; // px per second
+function autoScroll(){
+  let stopped = false, last, y;
+  const events = ['touchstart','wheel','keydown','mousedown'];
+  const stop = () => { stopped = true; };
+  setTimeout(() => events.forEach(ev => addEventListener(ev, stop, {once:true, passive:true})), 100);
+  const max = () => document.documentElement.scrollHeight - innerHeight;
+  function step(t){
+    if (stopped) return;
+    y += SPEED * Math.min(t - last, 100) / 1000; last = t;
+    window.scrollTo({top: y, behavior:'instant'});
+    if (y < max()) requestAnimationFrame(step);
+    else setTimeout(() => { if (!stopped) window.scrollBy({top: -Math.round(innerHeight * .25), behavior:'smooth'}); }, 700);
+  }
+  setTimeout(() => { if (stopped) return; y = scrollY; last = performance.now(); requestAnimationFrame(step); }, 2000);
+}
+
 $('cover').onclick = () => {
   if ($('cover').classList.contains('open')) return;
   $('cover').classList.add('open');
   document.body.classList.remove('locked');
   $('music').hidden = false;
   music(true); shower();
-  // 2 sec baad page thoda neeche sarke, taaki pata chale aur bhi hai (agar guest ne khud scroll nahi kiya)
-  let touched = false;
-  ['touchstart','wheel','keydown'].forEach(ev => setTimeout(() => addEventListener(ev, () => touched = true, {once:true, passive:true}), 100));
-  setTimeout(() => { if (!touched && scrollY < 20) window.scrollBy({top: Math.round(innerHeight * .32), behavior:'smooth'}); }, 2000);
+  autoScroll();
   if (navigator.vibrate) navigator.vibrate(60);
 };
 
