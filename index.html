@@ -337,7 +337,7 @@ function music(on){
 $('music').onclick = () => music(!playing);
 document.addEventListener('visibilitychange', () => { if (document.hidden && playing) music(false); });
 
-// 2 sec baad page apne aap neeche chalta hai, end pe thoda upar. Guest chhue to turant ruk jata hai.
+// 2 sec baad page apne aap neeche chalta hai, end pe wapas sabse upar. Guest chhue to turant ruk jata hai.
 const SPEED = 80; // px per second
 function autoScroll(){
   let stopped = false, last, y;
@@ -350,7 +350,7 @@ function autoScroll(){
     y += SPEED * Math.min(t - last, 100) / 1000; last = t;
     window.scrollTo({top: y, behavior:'instant'});
     if (y < max()) requestAnimationFrame(step);
-    else setTimeout(() => { if (!stopped) window.scrollBy({top: -Math.round(innerHeight * .25), behavior:'smooth'}); }, 700);
+    else setTimeout(() => { if (!stopped) window.scrollTo({top: 0, behavior:'smooth'}); }, 1500);
   }
   setTimeout(() => { if (stopped) return; y = scrollY; last = performance.now(); requestAnimationFrame(step); }, 2000);
 }
